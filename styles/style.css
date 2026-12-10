@@ -1,0 +1,260 @@
+/* Media css */
+@import "./media.css";
+@font-face {
+  font-family: "JosefinSans";
+  src: url("../fonts/JosefinSans-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+font-family: "JosefinSans";
+  src: url("../fonts/JosefinSans-Bold.ttf");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JosefinSans";
+  src: url("../fonts/JosefinSans-Medium.ttf");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JosefinSans";
+  src: url("../fonts/JosefinSans-SemiBold.ttf");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JotiOne";
+  src: url("../fonts/JotiOne-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+.wrapper {
+  max-width: 1110px;
+  margin: 0 auto;
+}
+/* Header */
+.site-header {
+  background-color: #FFF1F7;
+  padding-top: 28px;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.menu-link {
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 38px;
+  color: #3D2C2E;
+  text-decoration: none;
+  font-family: "JotiOne", Arial, sans-serif;
+  z-index: 10;
+}
+.nav__list {
+  padding: 0;
+  display: flex;
+  margin: 0;
+  list-style: none;
+}
+
+.nav__link {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 38px;
+  color: #3D2C2E;
+  text-decoration: none;
+  font-family: "JosefinSans", Arial, sans-serif;
+  letter-spacing: 0.14px;
+  opacity: 0.77;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+  position: relative;
+}
+.nav__link:hover {
+  opacity: 1;
+}
+
+.nav__item {
+  display: inline-block;
+  margin-right: 40px;
+}
+.nav__item:last-child {
+  margin-right: 0;
+}
+
+.Sign-up-button {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 38px;
+  color: #3D2C2E;
+  font-family: "JotiOne", Arial, sans-serif;
+  background-color: transparent;
+  border: 2px solid #3D2C2E;
+  border-radius: 190px;
+  width: 220px;
+  height: 58px;
+  padding: 10px 33px;
+  cursor: pointer;
+  letter-spacing: 1.6px;
+  box-sizing: border-box;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+.Sign-up-button:hover {
+  background-color: #FE72A0;
+  color: #fff;
+  border: 2px solid #FE72A0;
+  transition: color 0.3s ease-in-out, background-color 0.3s ease-out;
+}
+/* Header end */
+
+/* Hero section start */
+
+.hero {
+  background-color: #FFF1F7;
+  position: relative;
+}
+.hero__container {
+  height: 100%;
+}
+.hero__content {
+  display: flex;
+  padding-bottom: 43px;
+  padding-left: 168px;
+  padding-right: 108px;
+  height: 100%;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.hero__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 50px 0;
+  max-width: 785px;
+}
+
+.hero__title-line--regular {
+  position: relative;
+}
+
+.hero__image-wrapper {
+  display: flex;
+  align-items:  center;
+  justify-content: flex-end;
+}
+
+.hero__image {
+  display: block;
+  width: 471px;
+  height: 319px;
+  margin-top: 270px;
+  border: none;
+  object-fit: contain;
+  z-index: 1;
+}
+
+.availability {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 24px;
+  margin-left: 7px;
+}
+.availability__icon {
+  width: 33px;
+  height: 39px;
+}
+.availability__text {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: auto;
+  color: #3D2C2E;
+  letter-spacing: 0%;
+  font-family: "JosefinSans", Arial, sans-serif;
+}
+
+.hero__title {
+  margin: 0 0 32px;
+  font-size: 84px;
+  line-height: 98px;
+  letter-spacing: -7%;
+  width: 917px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.hero__title-line {
+  display: block;
+}
+
+.hero__title-line--bold {
+  font-weight: 400;
+  font-family: "JotiOne", Arial, sans-serif;
+  color: #3D2C2E;
+  display: block;
+}
+
+.hero__title-line--regular {
+  font-weight: 400;
+  font-family: "JosefinSans";
+  color: #3D2C2E;
+}
+.hero__subtitle {
+  font-family: "JosefinSans", Arial, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: -7%;
+  text-transform: uppercase;
+  color: #76595C;
+  margin: 0 0 32px;
+  max-width: 418px;
+}
+
+.hero__button.button {
+   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  
+  font-family: "JosefinSans", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 38px;
+  letter-spacing: 1.8px;
+  color: #FCEFE2;
+  
+  background-color: #FE72A0;
+  border: none;
+  border-radius: 247px;
+  
+  padding: 16px 36px;
+  width: 257px;
+  height: 66px;
+  box-sizing: border-box;
+  
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-left: 34px;
+}
+
+.hero__button.button:hover {
+  background-color: #e66590;
+  transform: scale(1.03);
+}
+
+
